@@ -1,4 +1,5 @@
 import React, { useState } from 'react'
+import { Link } from 'react-router-dom'
 
 function Nav() {
   const [isMenuOpen, setIsMenuOpen] = useState(false)
@@ -8,7 +9,7 @@ function Nav() {
   }
 
   return (
-    <nav className="sticky top-0 z-50 flex items-center justify-between bg-white px-6 py-4 shadow-sm md:px-12">
+    <nav dir="rtl" className="sticky top-0  z-50 flex items-center justify-between bg-white px-6 py-4 shadow-sm md:px-12">
       
       {/* 1. اللوجو (IRAQI) - ثابت في كل الشاشات */}
       <div className="text-2xl font-bold text-gray-800">IRAQI</div>
@@ -32,10 +33,10 @@ function Nav() {
         md:static md:w-auto md:bg-transparent md:py-0 md:flex-row md:shadow-none md:gap-8
         ${isMenuOpen ? 'flex opacity-100' : 'hidden md:flex'}
       `}>
-        <li><a href="#home" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Home</a></li>
-        <li><a href="#about" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">About</a></li>
-        <li><a href="#services" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Services</a></li>
-        <li><a href="#contact" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Contact</a></li>
+        <li><Link to="/" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Home</Link></li>
+        <li><Link to="../about" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">About</Link></li>
+        <li><Link to="/service" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Services</Link></li>
+        <li><Link to="/Contact" className="font-medium text-gray-700 hover:text-blue-500 transition-colors">Contact</Link></li>
       </ul>
 
     </nav>

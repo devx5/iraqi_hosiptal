@@ -1,4 +1,5 @@
 import React from 'react'
+import { Link } from 'react-router-dom'
 
 function Footer() {
   return (
@@ -54,40 +55,40 @@ function Footer() {
           </h4>
           <ul className="space-y-3.5 text-sm">
             <li>
-              <a
-                href="#"
+              <Link
+                to="/"
                 className="flex items-center gap-2 hover:text-blue-400 hover:-translate-x-1.5 transition-all duration-300"
               >
                 <span className="w-1 h-1 rounded-full bg-blue-600" />
                 <span>الرئيسية</span>
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="#"
+              <Link
+                to="/about"
                 className="flex items-center gap-2 hover:text-blue-400 hover:-translate-x-1.5 transition-all duration-300"
               >
                 <span className="w-1 h-1 rounded-full bg-blue-600" />
                 <span>عن العيادة</span>
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="#"
+              <Link
+                to="/Home"
                 className="flex items-center gap-2 hover:text-blue-400 hover:-translate-x-1.5 transition-all duration-300"
               >
                 <span className="w-1 h-1 rounded-full bg-blue-600" />
                 <span>أطباء المنصة</span>
-              </a>
+              </Link>
             </li>
             <li>
-              <a
-                href="#"
+              <Link
+                tof="/Reserving"
                 className="flex items-center gap-2 hover:text-blue-400 hover:-translate-x-1.5 transition-all duration-300"
               >
                 <span className="w-1 h-1 rounded-full bg-blue-600" />
                 <span>احجز موعداً</span>
-              </a>
+              </Link>
             </li>
           </ul>
         </div>

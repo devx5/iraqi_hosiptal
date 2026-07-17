@@ -11,7 +11,7 @@ import Footer from './Home/Footer';
 function App() {
   return (
   
-   <div className="App">
+   <div className="App overflow-x-hidden">
     <Nav/>
 <Header/>
 <FeateurdSection/>
